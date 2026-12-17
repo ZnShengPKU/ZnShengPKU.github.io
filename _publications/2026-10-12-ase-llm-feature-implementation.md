@@ -5,7 +5,7 @@ category: conferences
 permalink: /publication/2026-10-12-ase-llm-feature-implementation
 excerpt: 'Accepted at ASE 2026 (to appear).'
 date: 2026-10-12
-venue: 'ASE (to appear)'
+venue: 'ASE 2026'
 authors: 'Jia Li, Tingxuan Huang, Tiankuo Zhao, Yiming Wang, Yiran Zhang, Anshun Hu, Kechi Zhang, Lecheng Wang, **Zinan Sheng**, Kui Liu, Ge Li, Zhi Jin'
 citation: 'Jia Li, Tingxuan Huang, Tiankuo Zhao, Yiming Wang, Yiran Zhang, Anshun Hu, Kechi Zhang, Lecheng Wang, Zinan Sheng, Kui Liu, Ge Li, Zhi Jin. "Revisiting LLMs on New Feature Implementation in Real-World Software Development Practices." ASE 2026 (to appear).'
 ---
