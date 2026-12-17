@@ -11,10 +11,16 @@
   </h3>
   <p class="pub-card__authors">{{ post.authors | markdownify | remove: '<p>' | remove: '</p>' | strip_newlines }}</p>
   <div class="pub-card__footer">
-    {% if post.category == 'preprints' %}
-      <span class="pub-badge pub-badge--preprint">{{ post.venue }} · {{ post.date | date: "%Y" }}</span>
+    {% assign post_year = post.date | date: "%Y" %}
+    {% if post.venue contains post_year %}
+      {% assign badge_label = post.venue %}
     {% else %}
-      <span class="pub-badge pub-badge--published">{{ post.venue }} · {{ post.date | date: "%Y" }}</span>
+      {% assign badge_label = post.venue | append: " · " | append: post_year %}
+    {% endif %}
+    {% if post.category == 'preprints' %}
+      <span class="pub-badge pub-badge--preprint">{{ badge_label }}</span>
+    {% else %}
+      <span class="pub-badge pub-badge--published">{{ badge_label }}</span>
     {% endif %}
     <span class="pub-card__links">
       {% if post.paperurl %}<a class="pub-pill" href="{{ post.paperurl }}" target="_blank" rel="noopener">PDF</a>{% endif %}
