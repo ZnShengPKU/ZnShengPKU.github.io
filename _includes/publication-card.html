@@ -12,9 +12,7 @@
   <p class="pub-card__authors">{{ post.authors | markdownify | remove: '<p>' | remove: '</p>' | strip_newlines }}</p>
   <div class="pub-card__footer">
     {% assign post_year = post.date | date: "%Y" %}
-    {% assign venue_tail = post.venue | slice: -4, 4 %}
-    {% assign venue_tail_num = venue_tail | plus: 0 %}
-    {% if venue_tail_num >= 1900 %}
+    {% if post.venue contains ' 202' %}
       {% assign badge_label = post.venue %}
     {% else %}
       {% assign badge_label = post.venue | append: " · " | append: post_year %}
